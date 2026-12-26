@@ -1,7 +1,7 @@
-[README.md](https://github.com/user-attachments/files/28813323/README.md)
-# bafcminigolf# Pirate's Cove Glow Golf
+[README.md](https://github.com/user-attachments/files/36873016/README.md)
+# Jurassic Play Golf & Cornhole 
 
-A mobile-first scorecard web app for the Pirate's Cove glow golf course
+A mobile-first scorecard web app for the Jurassic Play golf & corn hole course
 at Big Apple Fun Center.
 
 ## Structure
